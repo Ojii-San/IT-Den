@@ -4,7 +4,7 @@ My experience mainly revolves around the following Microsoft tools and products:
 I was first interested in cybersecurity during my time in Desktop Support. Talking about security issues in my organization was the most interesting thing to talk about and it made me curious to learn how to learn how to remediate security issues.
 
 I recently participated in my first CTF in the NCL CTF Challenge.
-My experience was a rough, but amusing experience. Due to having very limited working knowledge of Linux, Security Investigations, and Offensive Security, it was pretty difficult. I also strictly worked on the challenges with only my limited knowledge and the internet. I was not able to use the generous handicaps that the NCL provided me due to not knowing how the NCL CTF Challenges worked.
+My experience was a rough, but amusing experience. Due to having very limited working knowledge of Linux, Security Investigations, and Offensive Security, it was pretty difficult. I also strictly worked on the challenges with only my limited knowledge and the internet. I was not able to use the generous handicaps that the NCL provided me due to not knowing how the NCL CTF Challenges worked. You can view my individual game experience here: https://www.cyberskyline.com/report/WGQH584QMG15
 
 Depsite my experience, I still did learn something I would consider very valuable for my cybersecurity journey: The Linux Shell.
 I spent a lot of time with PowerShell and know how powerful it can be in enabling me in my work. I failed to apply that mentality with my Linux Shell journey.
